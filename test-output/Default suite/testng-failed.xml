@@ -3,12 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="EWUian.SuccessStoryPreview">
+      <class name="tests.ContactFormTest">
         <methods>
-          <include name="PreviewSuccessStory"/>
+          <include name="tearDown"/>
+          <include name="verifyContactFormValidationAndSubmission"/>
           <include name="selectChromeDriver"/>
         </methods>
-      </class> <!-- EWUian.SuccessStoryPreview -->
+      </class> <!-- tests.ContactFormTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
